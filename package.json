@@ -1,0 +1,12 @@
+{
+  "name": "mastra-title-unhandled-rejection-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@mastra/core": "1.42.0",
+    "@mastra/memory": "1.20.0"
+  }
+}
